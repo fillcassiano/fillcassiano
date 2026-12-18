@@ -1,7 +1,7 @@
 # Felipe Cassiano Vieira
 
 **Consultor de Negócios e Analista de Implantação** · Agentes de IA aplicados a processos de negócio · Sistemas de Informação (UNIFASAM)
-Anápolis/GO, disponível para implantação de software e projetos de IA
+Disponível para implantação de software e projetos de IA
 
 Construo **agentes de IA que trabalham dentro das empresas**, leem os dados, executam processos e entregam relatórios para decisão humana. É o trabalho da minha empresa, a **B2A Agentes de IA**: sua empresa contrata, meus agentes trabalham.
 
