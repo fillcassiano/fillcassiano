@@ -3,7 +3,7 @@
 **Consultor de Negócios e Analista de Implantação** · Agentes de IA aplicados a processos de negócio · Sistemas de Informação (UNIFASAM)
 Disponível para implantação de software e projetos de IA
 
-Construo **agentes de IA que trabalham dentro das empresas**, leem os dados, executam processos e entregam relatórios para decisão humana. É o trabalho da minha empresa, a **B2A Agentes de IA**: sua empresa contrata, meus agentes trabalham.
+Construo **agentes de IA que trabalham dentro das empresas**, leem os dados, executam processos e entregam relatórios para decisão humana. É o que eu desenvolvo no **B2A Agentes de IA**, meu projeto pessoal de portfólio: desenho, construo e valido agentes para diferentes setores, como estudo prático de como a IA pode ser implantada na operação de uma empresa.
 
 Também trago a experiência de quem viveu a operação por dentro: anos em **compras, suprimentos e supply chain** no varejo e na saúde, como usuário de ERP (Linx), e formação em Sistemas de Informação. É essa combinação, processo + sistema + IA, que eu levo para cada projeto.
 
